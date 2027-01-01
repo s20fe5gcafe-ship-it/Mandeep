@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient log in | Advance Clinical Laboratory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-aside">
+      <a class="brand auth-brand" href="index.html"><span class="brand-mark"
+          aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-name">Advance
+          Clinical<span>Laboratory</span></span></a>
+      <div class="auth-aside-content">
+        <div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> PATIENT PORTAL</div>
+        <h1>Your care,<br>all in one <em>place.</em></h1>
+        <p>Sign in to continue to your Advance Clinical Laboratory patient portal.</p>
+        <div class="auth-benefit"><span>✓</span>
+          <div><b>A simple way to stay connected</b><small>Keep your laboratory information within reach.</small></div>
+        </div>
+      </div>
+      <div class="auth-doctor"><span class="doctor-avatar">RS</span><span><small>MED. LAB. TECH</small><b>Raghuvir
+            Singh</b></span><span class="auth-doctor-mark">ACL</span></div>
+    </section>
+    <section class="auth-main"><a class="back-home" href="index.html"><span>←</span> Back to home</a>
+      <div class="auth-card-wrap">
+        <div class="auth-card-heading"><span class="auth-card-icon" aria-hidden="true">↗</span>
+          <div>
+            <div class="eyebrow">WELCOME BACK</div>
+            <h2>Log in to your account</h2>
+            <p>Enter your details to access your patient portal.</p>
+          </div>
+        </div>
+        <form class="auth-form" action="#" method="post">
+          <label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel"
+            placeholder="Enter your mobile number" autocomplete="tel" inputmode="tel" required>
+          <p class="otp-hint">We’ll send a one-time password to this number.</p>
+          <div class="label-row"><label for="otp">One-time password (OTP)</label></div>
+          <div class="otp-entry"><input id="otp" name="otp" type="text" placeholder="Enter 6-digit OTP"
+              autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required><button
+              class="button button-send" type="button">Send OTP</button></div>
+          <button class="button button-primary button-submit" type="submit">Verify &amp; log in <span
+              aria-hidden="true">→</span></button>
+        </form>
+        <div class="auth-switch">New to the patient portal? <a href="register.html">Create an account</a></div>
+        <div class="auth-help"><span class="help-dot">?</span><span>Need help signing in?<br><a
+              href="index.html#contact">Contact the laboratory team</a></span></div>
+      </div>
+      <p class="auth-legal">By continuing, you agree to our <a href="#terms">Terms of Use</a> and <a
+          href="#privacy">Privacy Policy</a>.</p>
+    </section>
+  </main>
+</body>
+
+</html>
